@@ -43,25 +43,25 @@ const AddTODO = ({ addTodo, todo, updateTODO, editIndex }) => {
   }
 
   return (
-    <form className="container mb-4 todo-form "  onSubmit={HandleSubmit}>
+    <form className="container mb-4 todo-form " onSubmit={HandleSubmit}>
 
-    <div className='d-flex justify-content-center gap-3 '>
-          <input
-        type="text"
-        placeholder="Enter task"
-        value={input.task}
-        onChange={(e) => handleChange("task", e)}
-        className="form-control mb-3"
-      />
+      <div className='d-flex justify-content-center gap-3 '>
+        <input
+          type="text"
+          placeholder="Enter task"
+          value={input.task}
+          onChange={(e) => handleChange("task", e)}
+          className="form-control mb-3"
+        />
 
-      <input
-        type="text"
-        placeholder="Enter description"
-        value={input.description}
-        onChange={(e) => handleChange("description", e)}
-        className="form-control mb-3"
-      />
-    </div>
+        <input
+          type="text"
+          placeholder="Enter description"
+          value={input.description}
+          onChange={(e) => handleChange("description", e)}
+          className="form-control mb-3"
+        />
+      </div>
 
       <div className="text-center">
         <button type="submit" className="btn btn-primary">
