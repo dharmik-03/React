@@ -1,8 +1,8 @@
 
 import React, { useState } from 'react'
-import { signInWithEmailAndPassword, createUserWithEmailAndPassword } from "firebase/auth"
+import { signInWithEmailAndPassword, createUserWithEmailAndPassword, signInWithPopup } from "firebase/auth"
 
-import { auth } from "../config/firebase"
+import { auth, googleProvider } from "../config/firebase"
 
 const Auth = () => {
 
@@ -71,6 +71,28 @@ const Auth = () => {
 
     }
 
+    const handleGoogleLogin = async () => {
+
+        setMessage("")
+        setError("")
+
+        try {
+
+            const result = await signInWithPopup(auth, googleProvider)
+
+            SetUser(result.user.email)
+
+            setMessage("Google Login Successful!")
+
+        } catch (error) {
+
+            console.log(error.code, error.message)
+
+            setError("Google Sign In Failed")
+
+        }
+    }
+
 
     return (
 
@@ -100,7 +122,7 @@ const Auth = () => {
                 <br /><br />
 
                 <button type='button' onClick={() => setLogin(!isLogin)}>{isLogin ? "New User ? Register " : "already User ? login"}</button>
-
+                <button type='button' onClick={handleGoogleLogin}>Sign In With Google</button>
 
             </form>
 
