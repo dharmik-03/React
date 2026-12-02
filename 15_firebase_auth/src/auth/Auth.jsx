@@ -1,20 +1,31 @@
 
 import React, { useState } from 'react'
+import { signInWithEmailAndPassword, createUserWithEmailAndPassword } from "firebase/auth"
+
+import { auth } from "../config/firebase"
 
 const Auth = () => {
 
 
-    const [input, setInput] = useState({
+
+
+    const [isLogin, setLogin] = useState(true)
+
+    const [authData, setAuthData] = useState({
         email: "",
         password: ""
     })
 
 
-    const [isLogin, setLogin] = useState(true)
+    const [message, setMessage] = useState("")
+    const [error, setError] = useState("")
+
+
+    const [user, SetUser] = useState()
 
 
     const handleChange = (field, e) => {
-        setInput((prev) => {
+        setAuthData((prev) => {
             return {
                 ...prev,
                 [field]: e.target.value
@@ -23,20 +34,44 @@ const Auth = () => {
         })
     }
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault()
 
-        if(isLogin){
-            console.log("login",input)
+        setMessage("")
+        setError("")
+        try {
+
+            if (isLogin) {
+
+
+                const result = await signInWithEmailAndPassword(auth, authData.email, authData.password)
+
+
+                SetUser(result.user.email)
+                setMessage("Login successful!")
+
+
+            } else {
+                const result = await createUserWithEmailAndPassword(auth, authData.email, authData.password)
+
+
+
+                SetUser(result.user.email)
+                setMessage("Registration successful!")
+
+
+
+            }
+        } catch (error) {
+            setError("email or password is incorrect")
+
         }
 
-        
-        if(!isLogin){
-            console.log("register",input)
-        }
+
+
     }
 
-  
+
     return (
 
         <>
@@ -44,22 +79,33 @@ const Auth = () => {
 
             <form onSubmit={handleSubmit}>
 
-                <h1>{isLogin?"Login":"register"}</h1>
+                <h1>{isLogin ? "Login" : "register"}</h1>
                 <br />
 
                 <label htmlFor="email">Enter Email : </label>
-                <input type="email" value={input.email} onChange={(e) => handleChange("email", e)} />
+                <input type="email" value={authData.email} onChange={(e) => handleChange("email", e)} />
                 <br /><br />
                 <label htmlFor="password">Enter Password : </label>
-                <input type="password" value={input.password} onChange={(e) => handleChange("password", e)} />
+                <input type="password" value={authData.password} onChange={(e) => handleChange("password", e)} />
                 <br /><br />
 
                 <button type='submit'>{isLogin ? "login" : "register"}</button>
 
                 <br /><br />
 
-                <button onClick={()=>setLogin(!isLogin)}>{isLogin ? "New User ? Register " : "already User ? login"}</button>
+
+                <p style={{ color: "green" }}>{message}</p>
+                <p style={{ color: "red" }}>{error}</p>
+
+                <br /><br />
+
+                <button type='button' onClick={() => setLogin(!isLogin)}>{isLogin ? "New User ? Register " : "already User ? login"}</button>
+
+
             </form>
+
+
+
         </>
     )
 }
