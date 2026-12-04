@@ -6,6 +6,10 @@ Designed with a clean, understated SaaS aesthetic (inspired by Linear and Stripe
 
 ---
 
+Live URl :https://stockwise-inventory-tau.vercel.app/
+
+---
+
 ## Key Features
 
 ### 1. Minimal SaaS Dashboard
