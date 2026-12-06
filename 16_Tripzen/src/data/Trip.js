@@ -1,5 +1,5 @@
 
-const  trips = [
+const trips = [
   {
     id: 1,
     title: "Explore Manali",
@@ -24,7 +24,7 @@ const  trips = [
       "Breakfast",
       "Local Sightseeing",
       "Transportation"
-    ],  
+    ],
     bestTime: "October to June",
     featured: true
   },
@@ -142,4 +142,4 @@ const  trips = [
   }
 ];
 
-export default  trips
+export default trips

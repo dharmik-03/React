@@ -5,12 +5,12 @@ import { Outlet } from 'react-router-dom'
 const MainLayout = () => {
   return (
 
-<>
-    <NavbarComponents/>
-    <Outlet/>
-    
-</>
-)
+    <>
+      <NavbarComponents />
+      <Outlet />
+
+    </>
+  )
 }
 
 export default MainLayout
