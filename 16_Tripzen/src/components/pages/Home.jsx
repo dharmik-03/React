@@ -33,7 +33,7 @@ function CarouselComponents() {
             alt={slide.title}
             className="d-block w-100"
             style={{
-              height: "550px",
+              height: "45rem",
               objectFit: "cover",
               objectPosition: "center"
             }}
