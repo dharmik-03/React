@@ -1,4 +1,3 @@
-
 const trips = [
   {
     id: 1,
@@ -12,7 +11,7 @@ const trips = [
     reviews: 245,
     image: "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800",
     description:
-      "Experience the beauty of snow-covered mountains, peaceful valleys, and exciting adventure activities in Manali.",
+      "Explore the stunning beauty of Manali with snow-covered mountains, lush green valleys, and breathtaking landscapes. Enjoy exciting adventure activities, visit famous attractions, and experience the peaceful charm of the Himalayas.",
     highlights: [
       "Solang Valley",
       "Rohtang Pass",
@@ -40,7 +39,7 @@ const trips = [
     reviews: 189,
     image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800",
     description:
-      "Enjoy beautiful beaches, water sports, nightlife, and delicious seafood in India's most popular beach destination.",
+      "Enjoy a relaxing beach holiday in Goa with golden beaches, beautiful sunsets, exciting water sports, and vibrant nightlife. Explore popular attractions, taste delicious local food, and create unforgettable holiday memories.",
     highlights: [
       "Baga Beach",
       "Calangute Beach",
@@ -68,7 +67,7 @@ const trips = [
     reviews: 156,
     image: "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800",
     description:
-      "Explore royal palaces, historic forts, colorful markets, and experience the rich culture of Rajasthan.",
+      "Discover the royal heritage of Jaipur through magnificent palaces, historic forts, colorful markets, and traditional Rajasthani culture. Explore iconic landmarks, enjoy local cuisine, and experience the charm of the Pink City.",
     highlights: [
       "Hawa Mahal",
       "Amber Fort",
@@ -96,7 +95,7 @@ const trips = [
     reviews: 312,
     image: "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800",
     description:
-      "Relax in beautiful tea gardens, explore green hills, enjoy peaceful backwaters, and experience Kerala's natural beauty.",
+      "Experience Kerala's natural beauty with peaceful backwaters, misty mountains, and beautiful tea gardens. Explore scenic destinations, enjoy a relaxing houseboat stay, and escape into nature's peaceful surroundings.",
     highlights: [
       "Munnar Tea Gardens",
       "Eravikulam National Park",
@@ -124,7 +123,7 @@ const trips = [
     reviews: 278,
     image: "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=800",
     description:
-      "Discover the paradise on earth with stunning mountains, beautiful lakes, gardens, and unforgettable houseboat stays.",
+      "Discover the paradise of Kashmir with breathtaking mountains, beautiful lakes, and scenic valleys. Enjoy a memorable Shikara ride, explore famous gardens, and experience the beauty of Gulmarg and Pahalgam.",
     highlights: [
       "Dal Lake",
       "Gulmarg",
@@ -142,4 +141,4 @@ const trips = [
   }
 ];
 
-export default trips
+export default trips;
