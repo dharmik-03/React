@@ -12,6 +12,7 @@ function NavbarComponents() {
           <Nav className="me-auto">
             <Nav.Link as={NavLink} to="/">Home</Nav.Link>
             <Nav.Link as={NavLink} to="/trips">Trip</Nav.Link>
+            <Nav.Link as={NavLink} to="/login">Login</Nav.Link>
 
           </Nav>
         </Navbar.Collapse>
